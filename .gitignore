@@ -1,0 +1,4 @@
+# 不要提交真实 API Key
+.env
+*.env
+!.env.example
